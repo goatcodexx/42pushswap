@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:52 by sywee             #+#    #+#             */
-/*   Updated: 2026/11/30 15:52:20 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/01 20:24:47 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,11 +15,14 @@
 
 # include "libft.h"
 # include "ft_printf.h"
+# include <limits.h>
 
 typedef struct s_stack
 {
 	int	*data;
 	int	size;
 }	t_stack;
+
+int	parse_int(const char *s, int *out);
 
 #endif
