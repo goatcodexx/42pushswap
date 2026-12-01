@@ -1,0 +1,14 @@
+# Build output
+*.o
+*.a
+push_swap
+
+# Evaluation tools (downloaded from the intranet, not submitted)
+checker_linux
+checker_Mac
+
+# Personal notes
+EVAL_NOTES.md
+
+# Editor
+.vscode/
