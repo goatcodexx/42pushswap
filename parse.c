@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:22:08 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/02 19:47:16 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/02 21:51:40 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,6 @@ int	parse_int(const char *s, int *out)
 	long	n;
 
 	i = 0;
- 	n = 0;
 	sign = get_sign(s, &i);
 	if (ft_isdigit(s[i]) == 0)
 		return (0);
@@ -52,4 +51,17 @@ int	parse_int(const char *s, int *out)
 	}
 	*out = (int)(n * sign);
 	return (1);
+}
+
+void	free_split(char **parts)
+{
+	int	i;
+
+	i = 0;
+	while (parts[i] != NULL)
+	{
+		free(parts[i]);
+		i++;
+	}
+	free(parts);
 }

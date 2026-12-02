@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/02 20:58:22 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/02 21:48:02 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,15 +15,21 @@
 int	main(int ac, char *av[])
 {
 	int		i;
+	int		j;
 	char	**parts;
 
-	if (ac > 2)
-		parts = ft_split(av[1], ' ');
-	i = 0;
-	while (parts[i] != NULL)
+	j = 1;
+	while (j < ac)
 	{
-		ft_printf("[%s]\n", parts[i]);
-		i++;
+		parts = ft_split(av[j], ' ');
+		i = 0;
+		while (parts[i] != NULL)
+		{
+			ft_printf("[%s]\n", parts[i]);
+			i++;
+		}
+		free_split(parts);
+		j++;
 	}
 	return (0);
 }
