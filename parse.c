@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:22:08 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/03 18:30:43 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/03 19:11:50 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,7 +87,7 @@ int	check_args(int ac, char *av[])
 		i = 0;
 		while (parts[i] != NULL)
 		{
-			ft_printf("[%s]\n", parts[i]);
+			parse_int(parts[i], )
 			i++;
 		}
 		free_split(parts);
