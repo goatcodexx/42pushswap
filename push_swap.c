@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/03 17:24:16 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/03 17:39:46 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,12 @@ int	main(int ac, char *av[])
 		if (parts == NULL)
 		{
 			ft_putstr_fd("Error\n", 2);
+			return (1);
+		}
+		if (parts[0] == NULL)
+		{
+			ft_putstr_fd("Error\n", 2);
+			free_split(parts);
 			return (1);
 		}
 		i = 0;
