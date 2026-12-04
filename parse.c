@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:22:08 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/03 19:11:50 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/04 17:54:36 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,9 +67,23 @@ void	free_split(char **parts)
 	free(parts);
 }
 
+static int	check_parts(char **parts)
+{
+	int	i;
+	int	value;
+
+	i = 0;
+	while (parts[i] != NULL)
+	{
+		if (parse_int(parts[i], &value) == 0)
+			return (0);
+		i++;
+	}
+	return (1);
+}
+
 int	check_args(int ac, char *av[])
 {
-	int		i;
 	int		j;
 	char	**parts;
 
@@ -84,11 +98,10 @@ int	check_args(int ac, char *av[])
 			free_split(parts);
 			return (0);
 		}
-		i = 0;
-		while (parts[i] != NULL)
+		if (check_parts(parts) == 0)
 		{
-			parse_int(parts[i], )
-			i++;
+			free_split(parts);
+			return (0);
 		}
 		free_split(parts);
 		j++;
