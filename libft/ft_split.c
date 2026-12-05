@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/12 18:51:58 by sywee             #+#    #+#             */
-/*   Updated: 2025/12/21 21:54:35 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/05 18:58:57 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,10 @@ static char	**free_split(char **res, int word_count)
 
 	i = 0;
 	while (i < word_count)
-		free(res[i++]);
+	{
+		free(res[i]);
+		i++;
+	}
 	free(res);
 	return (NULL);
 }
@@ -53,7 +56,6 @@ static char	**split_words(char **res, const char *s, char c)
 	int	word;
 
 	start_pos = 0;
-	word_len = 0;
 	word = 0;
 	while (s[start_pos] != '\0')
 	{
