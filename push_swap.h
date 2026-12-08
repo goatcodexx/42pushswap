@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:52 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/03 17:50:48 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/08 22:10:17 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,8 +23,9 @@ typedef struct s_stack
 	int	size;
 }	t_stack;
 
+int		count_parts(char **parts);
 int		parse_int(const char *s, int *out);
 void	free_split(char **parts);
-int		check_args(int ac, char *av[]);
+int		check_args(int ac, char *av[], char ***parts_array);
 
 #endif

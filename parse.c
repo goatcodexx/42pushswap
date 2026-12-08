@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:22:08 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/07 21:53:48 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/08 22:23:28 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -82,29 +82,27 @@ static int	check_parts(char **parts)
 	return (1);
 }
 
-int	check_args(int ac, char *av[])
+int	check_args(int ac, char *av[], char ***parts_array)
 {
 	int		j;
 	char	**parts;
+	int		total_num;
 
 	j = 1;
+	total_num = 0;
 	while (j < ac)
 	{
 		parts = ft_split(av[j], ' ');
 		if (parts == NULL)
-			return (0);
+			return (-1);
 		if (parts[0] == NULL)
-		{
-			free_split(parts);
-			return (0);
-		}
+			return (free_split(parts), -1);
 		if (check_parts(parts) == 0)
-		{
-			free_split(parts);
-			return (0);
-		}
-		free_split(parts);
+			return (free_split(parts), -1);
+		total_num = total_num + count_parts(parts);
+		parts_array[j - 1] = parts;
 		j++;
 	}
-	return (1);
+	parts_array[j - 1] = NULL;
+	return (total_num);
 }
