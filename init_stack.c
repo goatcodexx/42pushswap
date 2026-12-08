@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 21:58:57 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/07 22:00:12 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/08 20:24:46 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,10 @@
 
 static int	count_parts(char **parts)
 {
-	
+	int	i;
+
+	i = 0;
+	while (parts[i] != NULL)
+		i++;
+	return (i);
 }
