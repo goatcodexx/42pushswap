@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/08 22:09:50 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/08 22:25:50 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	main(int ac, char *av[])
 
 	parts_array = malloc(sizeof(char**) * ac);
 	if (!parts_array)
-		return (NULL);
+		return (1);
 	total_num = check_args(ac, av, parts_array);
 	if (total_num == -1)
 	{
