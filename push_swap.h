@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:52 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/10 18:11:38 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/10 21:59:57 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,5 +29,6 @@ int		count_parts(char **parts);
 int		*array(int total_num, char ***parts_array);
 int		parse_int(const char *s, int *out);
 int		check_args(int ac, char *av[], char ***parts_array);
+void	sa(t_stack *a);
 
 #endif
