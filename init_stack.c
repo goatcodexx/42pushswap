@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 21:58:57 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/09 19:12:16 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/11 21:34:31 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,4 +46,17 @@ int	*array(int total_num, char ***parts_array)
 		i++;
 	}
 	return (arr);
+}
+
+int	init_stacks(t_stack *a, t_stack *b, int total_num, char ***parts_array)
+{
+	a->data = array(total_num, parts_array);
+	if (!a->data)
+		return (0);
+	b->data = ft_calloc(total_num, sizeof(int));
+	if (!b->data)
+		return (free(a->data), 0);
+	a->size = total_num;
+	b->size = 0;
+	return (1);
 }

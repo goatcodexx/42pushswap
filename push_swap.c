@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/11 20:10:03 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/11 22:08:48 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ void	print_stack(t_stack *s)
 int	main(int ac, char *av[])
 {
 	t_stack	a;
+	t_stack	b;
 	int		total_num;
 	char	***parts_array;
 
@@ -38,14 +39,13 @@ int	main(int ac, char *av[])
 		return (free_array(parts_array), ft_putstr_fd("Error\n", 2), 1);
 	if (total_num == 0)
 		return (free_array(parts_array), 0);
-	a.data = array(total_num, parts_array);
-	if (!a.data)
+	if (init_stacks(&a, &b, total_num, parts_array) == 0)
 		return (free_array(parts_array), ft_putstr_fd("Error\n", 2), 1);
-	a.size = total_num;
 	print_stack(&a);
 	rra(&a);
 	print_stack(&a);
 	free_array(parts_array);
 	free(a.data);
+	free(b.data);
 	return (0);
 }
