@@ -12,3 +12,9 @@ EVAL_NOTES.md
 
 # Editor
 .vscode/
+
+# AI tutor / assistant files
+.claude/
+.tutor/
+AGENTS.md
+CLAUDE.md

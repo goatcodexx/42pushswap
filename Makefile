@@ -6,7 +6,7 @@
 #    By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/30 15:42:17 by sywee             #+#    #+#              #
-#    Updated: 2026/12/10 21:52:27 by sywee            ###   ########.fr        #
+#    Updated: 2026/12/11 18:15:08 by sywee            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -21,7 +21,7 @@ LIBFT		= $(LIBFT_DIR)/libft.a
 PRINTF_DIR	= ft_printf
 PRINTF		= $(PRINTF_DIR)/libftprintf.a
 
-SRCS    	= push_swap.c parse.c init_stack.c free.c swap.c
+SRCS    	= push_swap.c parse.c init_stack.c free.c swap.c rotate.c
 OBJS    	= $(SRCS:.c=.o)
 
 all: $(NAME)
