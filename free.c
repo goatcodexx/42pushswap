@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:11:57 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/09 18:16:37 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/14 16:00:55 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,4 +36,11 @@ void	free_array(char ***parts_array)
 		i++;
 	}
 	free(parts_array);
+}
+
+void	free_all(char ***parts_array, t_stack *a, t_stack *b)
+{
+	free_array(parts_array);
+	free(a->data);
+	free(b->data);
 }

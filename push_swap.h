@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:52 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/11 22:44:50 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/14 15:47:10 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,9 +25,11 @@ typedef struct s_stack
 
 void	free_split(char **parts);
 void	free_array(char ***parts_array);
+void	free_all(char ***parts_array, t_stack *a, t_stack *b);
 int		count_parts(char **parts);
 int		*array(int total_num, char ***parts_array);
 int		init_stacks(t_stack *a, t_stack *b, int total_num, char ***parts_array);
+int		check_dup(t_stack *a);
 int		parse_int(const char *s, int *out);
 int		check_args(int ac, char *av[], char ***parts_array);
 void	pa(t_stack *a, t_stack *b);

@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/11 23:15:27 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/14 16:04:23 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,15 +42,8 @@ int	main(int ac, char *av[])
 		return (free_array(parts_array), 0);
 	if (init_stacks(&a, &b, total_num, parts_array) == 0)
 		return (free_array(parts_array), ft_putstr_fd("Error\n", 2), 1);
-	pb(&a, &b);
-	pb(&a, &b);
-	print_stack(&a);
-	print_stack(&b);
-	pa(&a, &b);
-	print_stack(&a);
-	print_stack(&b);
-	free_array(parts_array);
-	free(a.data);
-	free(b.data);
+	if (check_dup(&a) == 0)
+		return (free_all(parts_array, &a, &b), ft_putstr_fd("Error\n", 2), 1);
+	free_all(parts_array, &a, &b);
 	return (0);
 }

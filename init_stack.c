@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 21:58:57 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/11 21:34:31 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/14 15:40:04 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,5 +58,26 @@ int	init_stacks(t_stack *a, t_stack *b, int total_num, char ***parts_array)
 		return (free(a->data), 0);
 	a->size = total_num;
 	b->size = 0;
+	return (1);
+}
+
+int	check_dup(t_stack *a)
+{
+	int	i;
+	int	j;
+
+	i = 0;
+	while (i < a->size)
+	{
+		j = i + 1;
+		while (j < a->size)
+		{
+			if (a->data[i] == a->data[j])
+				return (0);
+			else
+				j++;
+		}
+		i++;
+	}
 	return (1);
 }
