@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 21:58:57 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/14 15:40:04 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/15 17:30:55 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,6 +77,20 @@ int	check_dup(t_stack *a)
 			else
 				j++;
 		}
+		i++;
+	}
+	return (1);
+}
+
+int	is_sorted(t_stack *a)
+{
+	int	i;
+
+	i = 0;
+	while (i < a->size - 1)
+	{
+		if (a->data[i] > a->data[i + 1])
+			return (0);
 		i++;
 	}
 	return (1);
