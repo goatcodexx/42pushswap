@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:52 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/16 18:07:10 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/16 19:29:01 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,6 +33,7 @@ int		check_dup(t_stack *a);
 int		is_sorted(t_stack *a);
 int		parse_int(const char *s, int *out);
 int		check_args(int ac, char *av[], char ***parts_array);
+void	sort_5(t_stack *a, t_stack *b);
 void	pa(t_stack *a, t_stack *b);
 void	pb(t_stack *a, t_stack *b);
 void	rra(t_stack *a);
