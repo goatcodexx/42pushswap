@@ -6,24 +6,12 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/17 20:23:14 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/17 20:55:40 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	print_stack(t_stack *s)
-{
-	int	i;
-
-	i = 0;
-	while (i < s->size)
-	{
-		ft_printf("%d ", s->data[i]);
-		i++;
-	}
-	ft_printf("\n");
-}
 
 void	sort_5(t_stack *a, t_stack *b)
 {

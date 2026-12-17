@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 17:26:50 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/17 20:11:59 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/17 20:32:26 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ static int	count_rounds(int size)
 
 	rounds = 0;
 	max = size - 1;
-	while (max > 0)
+	while (max != 0)
 	{
 		max = max >> 1;
 		rounds++;
