@@ -6,12 +6,11 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:41:49 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/17 20:55:40 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/17 20:57:03 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
 
 void	sort_5(t_stack *a, t_stack *b)
 {
