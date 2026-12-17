@@ -6,7 +6,7 @@
 /*   By: sywee <sywee@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 20:17:40 by sywee             #+#    #+#             */
-/*   Updated: 2026/12/16 19:24:11 by sywee            ###   ########.fr       */
+/*   Updated: 2026/12/17 22:03:51 by sywee            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ void	push_min_to_b(t_stack *a, t_stack *b)
 	pb(a, b);
 }
 
-// if sort 4 only do line 57-59 (rmb to give num = 4/5)
+// if sort 4 only do line 59-61 (rmb to give num = 4/5)
 // use num bc my size will change as I push_min_to_b
 void	sort45(t_stack *a, t_stack *b, int num)
 {
